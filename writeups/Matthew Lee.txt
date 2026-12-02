@@ -12,7 +12,10 @@ that dealt with the MVC and where we would place the methods. For example, when 
 stretch goal of VIP customers, we added methods like spawnVipCustomer() and isVip() to Game, which
 lives in the model. This led to us adding in the vipClicked() method into the GameController, which
 lives in the Controller, and finally implementing it into the GameWindow, which is our View, to
-display the new button and VIP customer. Transitioning over to what "seperation of concerns" means to
+display the new button and VIP customer. Additionally, another element that changed from our spec
+to our prototype was how we were able to manage all the customers timers by implementing an iterator
+with our queue. This allowed us to manage all timers, and remove customers who may not be at the
+front of the line if their patience runs out. Transitioning over to what "seperation of concerns" means to
 me now compared to Week 10, it helped me view our entire project in a more structured format as it gave
 each class and method a place, and it allowed for the actual project to become one, cohesive part instead
 of just inserted in classes and methods, as it can become messy and unorganized. On a similar note, MVC
