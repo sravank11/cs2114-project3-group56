@@ -4,3 +4,20 @@
 {\*\expandedcolortbl;;}
 \margl1440\margr1440\vieww11520\viewh8400\viewkind0
 }
+
+Reflection
+
+Some elements that changed from our spec to our prototype was how we handled different elements
+that dealt with the MVC and where we would place the methods. For example, when implementing our
+stretch goal of VIP customers, we added methods like spawnVipCustomer() and isVip() to Game, which
+lives in the model. This led to us adding in the vipClicked() method into the GameController, which
+lives in the Controller, and finally implementing it into the GameWindow, which is our View, to
+display the new button and VIP customer. Transitioning over to what "seperation of concerns" means to
+me now compared to Week 10, it helped me view our entire project in a more structured format as it gave
+each class and method a place, and it allowed for the actual project to become one, cohesive part instead
+of just inserted in classes and methods, as it can become messy and unorganized. On a similar note, MVC
+helped me organize our program more properly, and it allowed each part to perform its specific functions
+well and intertwine them properly, but at the same time it took quite some time for me to actually
+pick up where certain aspects would go. In general though, even though it was confusing and time
+consuming at times, it allowed our program to be more organized as a whole and I had an easier time
+working around it.
