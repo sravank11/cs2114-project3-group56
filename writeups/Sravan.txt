@@ -1,6 +1,12 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2870
-\cocoatextscaling0\cocoaplatform0{\fonttbl}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-}
+# Individual Reflection — Project 3: Order Rush
+**Sravan Surapaneni**
+
+Our project changed from the original specification when we added a separate VIP priority queue. We also added more checks for incorrect orders, impatient customers, and invalid actions. These changes made the game more reliable.
+
+In Week 10, I thought separation of concerns just meant splitting code into different classes. Now I understand that each class should have its own responsibility. `Game.java` handles the game logic, `GameWindow.java` displays the GUI, and `GameController.java` connects them. This made testing easier because we could run JUnit tests without opening the GUI.
+
+Adding VIP customers showed us that our design could support new features, but it also revealed some weaknesses. We had to update several methods to handle two queues. If I started over, I would create a shared system for managing different customer types to avoid repeating code.
+
+MVC sometimes felt like extra work because simple actions had to pass through multiple classes. Connecting the GUI and controller also took more effort than expected. However, this helped us keep the code organized and made debugging easier.
+
+My use of GenAI changed across the three projects. In Budget Tracker, I mainly used it for understanding code structure. In Song Suggestion Queue, I used it more for debugging and testing ideas. For Order Rush, I used it to help review the GUI, VIP feature, and test cases. I learned that GenAI can be helpful, but its suggestions still need to be checked against our existing code and requirements.
