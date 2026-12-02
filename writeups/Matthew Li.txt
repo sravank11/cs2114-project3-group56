@@ -4,3 +4,11 @@
 {\*\expandedcolortbl;;}
 \margl1440\margr1440\vieww11520\viewh8400\viewkind0
 }
+
+Reflection
+
+The biggest thing that changed from our spec was how we handled the VIP customers. In Deliverable 3 we predicted that Customer, Game, and GameWindow would all have to change, but in reality Customer never changed as a result. Game keeps a second queue called vipLine along with a set of VIP ids, so the customer object stays the same and only Game knows who is a VIP. I think that worked out better than our plan, since the line is what decides who gets served first, so the rule should be implemented there and not on the customer. Patience was the other big thing that was harder than I expected. In tick(), every customer in both lines loses patience, not just the front one, and I had to collect the impatient customers first and add strikes afterward. The third strike ends the game and empties the line, which would break the loop if I did both at once.
+
+Before this project, separation of concerns to me meant putting different jobs in different classes so the code is easier to read. Now it means a class should work without knowing who is using it. Game never imports Swing, so GameTest and VipQueueTest run without opening a window, and GameListener lets the model notify the view without knowing the view exists.
+
+MVC helped most with testing and with finding where a change belonged. It got in the way a little with the VIP button, which meant edits in Game, GameController, GameWindow, and the tests just to add one feature. Most of the controller is also small methods that only call Game, which felt like extra steps until I saw they kept the window from touching the model directly.
